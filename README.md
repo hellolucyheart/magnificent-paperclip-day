@@ -14,6 +14,7 @@ humblest object on the desk.
 
 Entry for the [make.fun](https://make.fun) bounty
 ["Name a Tiny Holiday for Today"](https://make.fun/c/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+([bounty page](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6))
 by [@hellolucyheart](https://make.fun/@hellolucyheart).
 
 ## How it works
